@@ -4,7 +4,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04151f,100:183a37&height=170&section=header&text=Asgeir%20Jacobsen&fontSize=52&fontColor=e9c85b&animation=fadeIn&fontAlignY=38&desc=Informatics%20%40%20NTNU&descSize=16&descAlignY=60" width="100%" alt="Asgeir Jacobsen" />
 </a>
 
-<a href="https://asgeir-portofolje.netlify.app">
+<a href="http://asgeirjacobsen.no/">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=1200&color=E9C85B&center=true&vCenter=true&width=520&lines=I+love+building+apps+and+learning+new+tech;Step+inside+my+portfolio+%E2%86%92" alt="I love building apps and learning new tech" />
 </a>
 
