@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://asgeir-portofolje.netlify.app">
+<a href="http://asgeirjacobsen.no/">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:04151f,100:183a37&height=170&section=header&text=Asgeir%20Jacobsen&fontSize=52&fontColor=e9c85b&animation=fadeIn&fontAlignY=38&desc=Informatics%20%40%20NTNU&descSize=16&descAlignY=60" width="100%" alt="Asgeir Jacobsen" />
 </a>
 
@@ -10,7 +10,7 @@
 
 <br />
 
-<a href="https://asgeir-portofolje.netlify.app"><img src="https://img.shields.io/badge/Visit_my_portfolio-asgeir--portofolje.netlify.app-04151f?style=for-the-badge&logo=netlify&logoColor=04151f&labelColor=E9C85B" alt="Visit my portfolio" /></a>
+<a href="http://asgeirjacobsen.no/"><img src="https://img.shields.io/badge/Visit_my_portfolio-asgeirjacobsen.no-04151f?style=for-the-badge&logo=netlify&logoColor=04151f&labelColor=E9C85B" alt="Visit my portfolio" /></a>
 <a href="https://www.linkedin.com/in/asgeir-jacobsen-96b95b325/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 </div>
@@ -23,9 +23,8 @@ I'm an **Informatics student at NTNU** who loves building apps, learning new tec
 
 | | Project | What it is |
 | :-: | :-- | :-- |
-| 🗺️ | **[Portfolio](https://asgeir-portofolje.netlify.app)** | A name made of characters, a map of Tromsø and probably too many animations |
+| 🗺️ | **[Portfolio](http://asgeirjacobsen.no/)** | A name made of characters, a map of Tromsø and probably too many animations |
 | 🏎️ | **[KartTracker](https://kartingmario.netlify.app/)** | Mario Kart tournaments for me and my friends: leaderboards, stats and a Beeriokart bracket |
-| 🍺 | **[Når stenger ølsalget?](https://xn--nrstengerlsalget-dob46a.no/)** | A live countdown to when beer sale closes in Norway, holidays included |
 
 ## Tech I use
 
